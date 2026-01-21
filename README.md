@@ -28,8 +28,6 @@ JavaScript (ES6+)
 
 HTML5, CSS3
 
-Axios
-
 React Hooks
 
 ## Backend
